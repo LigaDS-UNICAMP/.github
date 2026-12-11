@@ -84,30 +84,46 @@ Estruturamos nossas frentes de atuação como produtos orientados a gerar impact
 </div>
 
 ---
-
 ### 🚀 Vitrine de Projetos
 
-Nossos projetos são divididos em **Aplicações Interativas** (com interface web pronta para uso) e **Estudos Analíticos & Agentes** (repositórios técnicos documentados):
+Nossos projetos são organizados por formato de entrega. Você também pode navegar diretamente pelos filtros oficiais da organização:
+
+<p align="center">
+  <a href="https://github.com/orgs/LigaDS-UNICAMP/repositories?q=props.entrega%3Astreamlit-app">
+    <img src="https://img.shields.io/badge/🔍_Filtrar_Apps_Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Filtrar Streamlit" />
+  </a>
+  <a href="https://github.com/orgs/LigaDS-UNICAMP/repositories?q=props.entrega%3Aanalise-notebook">
+    <img src="https://img.shields.io/badge/📓_Filtrar_Notebooks_&_Estudos-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Filtrar Notebooks" />
+  </a>
+  <a href="https://github.com/orgs/LigaDS-UNICAMP/repositories?q=props.entrega%3Aagente-ia">
+    <img src="https://img.shields.io/badge/🤖_Filtrar_Agentes_de_IA-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Filtrar Agentes IA" />
+  </a>
+</p>
 
 #### 🖥️ Aplicações Interativas (Deploy em Streamlit)
-> *Explore nossos modelos e dashboards diretamente no navegador:*
+> *Soluções com interface web interativa prontas para exploração no navegador:*
 
 | Projeto | Problema de Negócio & Solução | Acesso |
 | :--- | :--- | :--- |
-| **FakeNews Analytics** | Classificação e análise exploratória de notícias falsas com interface interativa | [🌐 Abrir App](https://github.com/LigaDS-UNICAMP) • [📂 Código](https://github.com/LigaDS-UNICAMP) |
-| **Projeto em Deploy #2** | *Em breve — nova aplicação interativa da gestão 2026* | [📂 Repositórios](https://github.com/orgs/LigaDS-UNICAMP/repositories) |
+| **FakeNews Analytics** | Classificação e análise exploratória de notícias falsas com interface interativa | [🌐 Abrir App](https://share.streamlit.io/) • [📂 Código](https://github.com/LigaDS-UNICAMP) |
+| **Controle Financeiro** | Painel interativo para acompanhamento de fluxo de caixa e indicadores financeiros | [🌐 Abrir App](https://share.streamlit.io/) • [📂 Código](https://github.com/LigaDS-UNICAMP/Controle-Financeiro-streamlit-) |
+| **Crop Analysis** | Análise exploratória e visualização de produtividade e variáveis agrícolas | [🌐 Abrir App](https://share.streamlit.io/) • [📂 Código](https://github.com/LigaDS-UNICAMP) |
+| **Calculadora de Notas Unicamp** | Simulador interativo de médias, exames e aprovação para graduandos da Unicamp | [🌐 Abrir App](https://share.streamlit.io/) • [📂 Código](https://github.com/LigaDS-UNICAMP/Calculadora-de-Notas-streamlit-) |
 
-#### 📈 Estudos Analíticos, Modelagem & Agentes de IA
-> *Pipelines, modelagem estatística, agentes de IA e documentação completa no GitHub:*
+#### 📈 Estudos Analíticos, Modelagem & Agentes de IA (Sem Streamlit)
+> *Pipelines, modelagem estatística, agentes de IA e documentação técnica completa no GitHub:*
 
 | Projeto | Escopo Técnico | Repositório |
 | :--- | :--- | :--- |
 | **AI Agent — RH** | Agente inteligente para triagem e automação de processos de Recursos Humanos | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
 | **People Analytics** | Análise de indicadores de retenção, perfil e performance de colaboradores | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
+| **Diagnóstico de Engajamento (RH)** | Estudo estatístico de satisfação e fatores de engajamento organizacional | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP/Diagnostico_de_Engajamento_Satisfacao_de_Colaboradores_People-Analytics_nostreamlit) |
 | **Marketing Analytics** | Segmentação e análise de retorno de campanhas orientadas a dados | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
-| **Matriz Energética x PIB** | Correlação, PCA, K-Means e Regressão sobre transição energética (Base OWID) | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
-| **Análise Climática INMET** | Projeto fundador da Liga: séries temporais e tratamento de dados meteorológicos | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
-
+| **Análise Estratégica de Clientes** | Correlações e clusterização de perfil de clientes para apoio ao marketing | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP/Analise-Estrategica-clientes-de-uma-empresa-no-streamlit-) |
+| **Matriz Energética x PIB** | Correlação, PCA, K-Means e Regressão sobre transição energética (Base OWID) | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP/Matriz-Energetica-x-Crescimento-Economico-no-stream-) |
+| **Previsão de Preços Imobiliários** | Modelagem preditiva e regressão aplicada à precificação do mercado imobiliário | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP/Previsao-Precos-Imobiliarios-no-stream-) |
+| **Previsão de Estoque E-commerce** | Séries temporais e previsão de demanda para gestão de inventário | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP) |
+| **Análise de Rotas Urbanas (SP)** | Otimização de rotas com Teoria dos Grafos (`OSMnx`/`NetworkX`) e dados do IBGE | [📂 Ver Projeto](https://github.com/LigaDS-UNICAMP/Analise-de-Rotas-Urbanas-em-SP) |
 ---
 
 ### 📚 Capacitação Interna — Trilha *Data Class*
